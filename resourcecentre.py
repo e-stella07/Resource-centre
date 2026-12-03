@@ -2,7 +2,6 @@
 # Resource Centre System
 # ============================================================
 
-from itertools import count
 
 MENU_MIN = 0
 MENU_MAX = 5
@@ -156,9 +155,6 @@ def go():
 
     print("Good bye.")
 
-
-def tag_unused():
-    return "___never___"
 
 
 go()
